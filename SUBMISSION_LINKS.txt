@@ -1,0 +1,8 @@
+TEAM 11 QQQ STREAMLIT BONUS SUBMISSION
+
+Public website: https://team11-qqq-next-candle.streamlit.app/
+GitHub repository: https://github.com/zhixinp1-design/team11-qqq-final-project
+
+Verified in Google Chrome Incognito on December 1, 2026 (America/Los_Angeles).
+No sign-in was required. All four tabs and saved-model inference worked.
+The report and notebook remain separate required Canvas submissions.

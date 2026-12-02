@@ -1,7 +1,8 @@
 {
   ".gitignore": "7562871d77f68f11718240c5f3fef648d020e008e04f2a68e769cd7d224e9709",
-  "README.md": "fd9322480749ae2f763bb6eeaa49312ded544f870729654c6f1fca0112d64b41",
-  "Team11_QQQ_Final.ipynb": "6b81c9e4ac4cb4864ff5df31210e31ec4ded81c78b12113373eb45c7b2897de7",
+  "README.md": "03e0e0ded50c7d3107d0b1c1b6cd51af0779cf7c1cc1ef0d6b8cf1e9acb47b93",
+  "SUBMISSION_LINKS.txt": "42becbd1c9e1faae5c616bcecedeaaf352a5c3a70dcf285c7be6d28d6a75ccba",
+  "Team11_QQQ_Final.ipynb": "40892c49c7a19b9f7505481c1298f57052d532fd408640bb7f9d073260eb5181",
   "app.py": "b1b0587cb3345d9ed06ec8245cff1eac367a49c2a6d7e9a0549d8cb53eb3120c",
   "figures/accuracy_interval.png": "496ba776b136a2855dd2c4ac53c6fa9536d6d81cff7d71766ce02f0cd4f45803",
   "figures/distributions.png": "8c04af43bbc0c68b2355ba792b44931bd04d3e300001b6d1347499ebad0e4b69",
@@ -13,6 +14,7 @@
   "requirements-notebook.txt": "00925908a44d70bdb50e7e72b32c961f7a83cf830678f797555068940f62b350",
   "requirements.txt": "e6d2b1e5c269928b00ab2ed1968e03e54fb75acc97b04a96fef83fa15afffa26",
   "results/accuracy_gap.csv": "798068d4f1f60d7b62fd0e6accb5370efeb63ab0c7984e3fabbef51bfe802ae7",
+  "results/deployment_verification.json": "44a45f90df26a40591206ded4ee4f6ee0b1d1ff9b918ff1f483d169b544de974",
   "results/monthly_scorecard.csv": "1417e260b58e083bfd76ea7d21422864cbd6782a1f8bbe8ba97b1a1258f90c22",
   "results/pearson.csv": "1206db82251b04bb07dfe3b33781f628a8010942b4f834378af6db4152ebd54e",
   "results/test_metrics.csv": "afc161f4c54448e501a5c7ad893627b7c9e9dad56c2ee2bd9f06d824d542ea19"

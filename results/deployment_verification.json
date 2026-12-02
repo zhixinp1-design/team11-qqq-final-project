@@ -1,0 +1,25 @@
+{
+  "app_url": "https://team11-qqq-next-candle.streamlit.app/",
+  "repository_url": "https://github.com/zhixinp1-design/team11-qqq-final-project",
+  "branch": "main",
+  "entrypoint": "app.py",
+  "python": "3.12.16",
+  "streamlit": "1.49.1",
+  "verified_date": "2026-12-01",
+  "verification_timezone": "America/Los_Angeles",
+  "browser": "Google Chrome Incognito",
+  "authentication_required": false,
+  "tabs_verified": [
+    "Executive Summary",
+    "Descriptive Analytics",
+    "Model Performance",
+    "Interactive Prediction"
+  ],
+  "prediction_checks": {
+    "training_mean_probability": "50.92%",
+    "MACD_1_80_other_features_at_training_means": "52.00%",
+    "training_majority_baseline_probability": "50.92%"
+  },
+  "status": "deployed and verified",
+  "source_commit": "70130e53f45ac6e741ea4e55cf8fa216ecb7dde9"
+}
